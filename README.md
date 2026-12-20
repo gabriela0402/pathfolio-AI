@@ -1,10 +1,10 @@
-# Evidentia AI
+# Pathfolio AI
 
 > Evidence-based resume builder powered by retrieval-augmented generation.
 
 ## Sobre o projeto
 
-O Evidentia AI é uma aplicação que ajuda candidatos a adaptar seus currículos para diferentes vagas utilizando informações fornecidas pelo próprio usuário.
+O Pathfolio AI é uma aplicação que ajuda candidatos a adaptar seus currículos para diferentes vagas utilizando informações fornecidas pelo próprio usuário.
 
 O usuário poderá:
 
